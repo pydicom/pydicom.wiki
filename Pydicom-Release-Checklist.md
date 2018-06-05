@@ -1,10 +1,23 @@
 # Release Checklist
+- create an issue for the release and [copy the check list]() there
+- edit version number in _version.py
+- update Release Notes by going through revision history
+- [publish on PyPi](#publish-on-pypi)
+- [create a release on GitHub](#create-a-github-release)
+- update documentation version on GitHub Pages
+- announce on pydicom google group
+
+## Checklist template
+Copy the following block into your release issue to get a clickable check list:
+```
+### Release check list ([more information](https://github.com/pydicom/pydicom/wiki/Pydicom-Release-Checklist))
 - [ ] edit version number in _version.py
 - [ ] update Release Notes by going through revision history
-- [ ] [publish on PyPi](#publish-on-pypi)
-- [ ] [create a release on GitHub](#create-a-github-release)
+- [ ] publish on PyPi
+- [ ] create a release on GitHub
 - [ ] update documentation version on GitHub Pages (TODO)
 - [ ] announce on pydicom google group
+```
 
 ## Publish on Pypi
 ### Preconditions
