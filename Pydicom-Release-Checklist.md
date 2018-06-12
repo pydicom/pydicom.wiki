@@ -5,6 +5,7 @@
 - check in the changes and [create a branch and a GitHub release](#create-a-branch-and-a-github-release)
 - [publish on PyPi](#publish-on-pypi)
 - [update documentation version on GitHub Pages](#update-documentation-version)
+- update the version in the master to next minor development version by using `bumpversion minor`
 - announce on pydicom google group
 
 ## Checklist template
@@ -16,6 +17,7 @@ Copy the following block into your release issue to get a clickable check list:
 - [ ] check in the changes and create a branch and a GitHub release
 - [ ] publish on PyPi
 - [ ] update documentation version on GitHub Pages
+- [ ] update the version in the master to next minor development version by using `bumpversion minor`
 - [ ] announce on pydicom google group
 ```
 
