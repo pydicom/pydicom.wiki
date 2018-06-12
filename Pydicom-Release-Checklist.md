@@ -1,21 +1,21 @@
 # Release Checklist
 - create an issue for the release and [copy the check list]() there
-- edit version number in _version.py
 - update Release Notes by going through revision history
+- update the version to release by using `bumpversion release`
+- check in the changes and [create a branch and a GitHub release](#create-a-branch-and-a-github-release)
 - [publish on PyPi](#publish-on-pypi)
-- [create a release on GitHub](#create-a-github-release)
-- update documentation version on GitHub Pages
+- [update documentation version on GitHub Pages](#update-documentation-version)
 - announce on pydicom google group
 
 ## Checklist template
 Copy the following block into your release issue to get a clickable check list:
 ```
 ### Release check list ([more information](https://github.com/pydicom/pydicom/wiki/Pydicom-Release-Checklist))
-- [ ] edit version number in _version.py
 - [ ] update Release Notes by going through revision history
+- [ ] update the version to release by using `bumpversion release`
+- [ ] check in the changes and create a branch and a GitHub release
 - [ ] publish on PyPi
-- [ ] create a release on GitHub
-- [ ] update documentation version on GitHub Pages (TODO)
+- [ ] update documentation version on GitHub Pages
 - [ ] announce on pydicom google group
 ```
 
@@ -63,11 +63,23 @@ twine upload dist/*
 ```
 Check again [on PyPi](https://pypi.org/project/pydicom).
 
-## Create a GitHub release
+## Create a branch and a GitHub release
 
-* on GitHub, go to [Releases](https://github.com/pydicom/pydicom/releases)
-* click on "Draft a new release"
+* on the [GitHub project page](https://github.com/pydicom/pydicom), create a release branch by clicking on the `branch` dropdown and typing the release version number (in the format #.#.#) into the text field
+* go to [Releases](https://github.com/pydicom/pydicom/releases) and click on "Draft a new release"
 * enter the tag version in the format `v#.#.#`, e.g. the version number with a prepended "v"
 * enter the version number as the release title
 * add a short description for the release (you may edit this later!)
 * click "Publish release"
+
+## Update documentation version
+
+The documentation version is updated by updating the link to the documentation:
+```
+git checkout gh-pages
+cp -r dev major.minor  # major.minor represent a version of the release (1.0)
+unlink stable
+ln -s major.minor stable
+git add major.minor
+git commit -am 'DOC new release major.minor
+```
