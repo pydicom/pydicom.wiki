@@ -40,9 +40,9 @@ username:<your username>
 password:<your password>
 ```
 
-Make sure twine is installed and setuptools and wheel are up-to-date:
+Make sure twine (at least version 1.11.0), setuptools (>= 38.6.0) and wheel (>= 0.31.0) are installed:
 ```
-pip install twine
+pip install -U twine
 pip install -U setuptools
 pip install -U wheel
 ```
