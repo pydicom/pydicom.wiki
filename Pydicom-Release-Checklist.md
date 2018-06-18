@@ -1,11 +1,11 @@
 # Release Checklist
 - create an issue for the release and [copy the check list]() there
 - update Release Notes by going through revision history
-- update the version to release by using `bumpversion release`
+- update the version in `pydicom/_version.py` to release
 - check in the changes and [create a branch and a GitHub release](#create-a-branch-and-a-github-release)
 - [publish on PyPi](#publish-on-pypi)
 - [update documentation version on GitHub Pages](#update-documentation-version)
-- update the version in the master to next minor development version by using `bumpversion minor`
+- update the version in `pydicom/_version.py` in master to next development version
 - announce on pydicom google group
 
 ## Checklist template
@@ -13,11 +13,11 @@ Copy the following block into your release issue to get a clickable check list:
 ```
 ### Release check list ([more information](https://github.com/pydicom/pydicom/wiki/Pydicom-Release-Checklist))
 - [ ] update Release Notes by going through revision history
-- [ ] update the version to release by using `bumpversion release`
+- [ ] update the version in `pydicom/_version.py` to release
 - [ ] check in the changes and create a branch and a GitHub release
 - [ ] publish on PyPi
 - [ ] update documentation version on GitHub Pages
-- [ ] update the version in the master to next minor development version by using `bumpversion minor`
+- [ ] update the version in `pydicom/_version.py` in master to next development version
 - [ ] announce on pydicom google group
 ```
 
@@ -56,7 +56,10 @@ python setup.py bdist_wheel
 twine upload -r pypitest dist/*
 ```
 Check that pydicom is now [live on Test PyPi](https://test.pypi.org/project/pydicom). 
-In particular, try downloading the wheel package and install it in a new virtual environment via pip.
+In particular, try downloading the wheel package and install it in a new virtual environment via pip:
+```
+pip install --index-url https://test.pypi.org/simple/ pydicom
+```
 Check that all needed files are installed.
 
 ### Release on PyPI
