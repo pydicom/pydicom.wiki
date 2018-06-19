@@ -5,8 +5,10 @@
 - check in the changes and [create a branch and a GitHub release](#create-a-branch-and-a-github-release)
 - [publish on PyPi](#publish-on-pypi)
 - [update documentation version on GitHub Pages](#update-documentation-version)
-- update the version in `pydicom/_version.py` in master to next development version
+- merge auto-generated [PR in conda-forge pydicom-feedstock](https://github.com/conda-forge/pydicom-feedstock/pulls)
+- update the version in `pydicom/_version.py` in master to next development version 'major.minor.0.dev0'
 - announce on pydicom google group
+
 
 ## Checklist template
 Copy the following block into your release issue to get a clickable check list:
@@ -17,7 +19,8 @@ Copy the following block into your release issue to get a clickable check list:
 - [ ] check in the changes and create a branch and a GitHub release
 - [ ] publish on PyPi
 - [ ] update documentation version on GitHub Pages
-- [ ] update the version in `pydicom/_version.py` in master to next development version
+- [ ] update the version in `pydicom/_version.py` in master to next development version (major.minor.0.dev0)
+- [ ] merge auto-generated PR in conda-forge pydicom-feedstock
 - [ ] announce on pydicom google group
 ```
 
