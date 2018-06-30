@@ -63,6 +63,8 @@ In particular, try downloading the wheel package and install it in a new virtual
 ```
 pip install --index-url https://test.pypi.org/simple/ pydicom
 ```
+If the version is a pre-release version, also add `--pre` in the line above.
+
 Check that all needed files are installed.
 
 ### Release on PyPI
