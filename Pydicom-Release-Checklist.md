@@ -92,4 +92,11 @@ unlink stable
 ln -s major.minor stable
 git add major.minor
 git commit -am 'DOC new release major.minor
+git push origin gh-pages  (commits directly, no PR needed)
 ```
+
+## Update master version
+
+* on github, edit _version.py to version major.<new minor>.0.dev0
+* create pull request to update master
+
