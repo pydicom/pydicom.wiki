@@ -50,9 +50,9 @@ pip install -U setuptools
 pip install -U wheel
 ```
 
-### Create a universal wheel package
+### Create a universal wheel package and a source package
 ```
-python setup.py bdist_wheel
+python setup.py sdist bdist_wheel
 ```
 ### Release on TestPypi
 ```
