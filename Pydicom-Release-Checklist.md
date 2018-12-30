@@ -91,7 +91,7 @@ cp -r dev major.minor  # major.minor represent a version of the release (1.0)
 unlink stable
 ln -s major.minor stable
 git add major.minor
-git commit -am 'DOC new release major.minor
+git commit -am 'DOC new release major.minor [skip-ci]'
 git push origin gh-pages  (commits directly, no PR needed)
 ```
 
