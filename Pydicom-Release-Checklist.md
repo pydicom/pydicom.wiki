@@ -4,13 +4,14 @@
 - update Release Notes by going through revision history
 - update the version in `pydicom/_version.py` to release
 - check in the changes and [create a branch and a GitHub release](#create-a-branch-and-a-github-release)
+- check for the new DOI at https://zenodo.org/account/settings/github/repository/pydicom/pydicom),
+  and update the  README.md in the release branch
 - [publish on PyPi](#publish-on-pypi)
 - [update documentation version on GitHub Pages](#update-documentation-version)
 - merge auto-generated [PR in conda-forge pydicom-feedstock](https://github.com/conda-forge/pydicom-feedstock/pulls)
-- update the version in `pydicom/_version.py` in master to next development version 'major.minor.0.dev0'
-- update DOI (check for the number at https://zenodo.org/account/settings/github/repository/pydicom/pydicom)
+- update the version in `pydicom/_version.py` in master to next development version 'major.minor.0.dev0',
+  and update the DOI in the README.md
 - announce on pydicom google group
-
 
 ## Checklist template
 Copy the following block into your release issue to get a clickable check list:
@@ -21,11 +22,13 @@ Copy the following block into your release issue to get a clickable check list:
 - [ ] update Release Notes by going through revision history
 - [ ] update the version in `pydicom/_version.py` to release
 - [ ] check in the changes and create a branch and a GitHub release
+- [ ] get the new DOI at https://zenodo.org/account/settings/github/repository/pydicom/pydicom),
+      and update the README.md in the release branch
 - [ ] publish on PyPi
 - [ ] update documentation version on GitHub Pages
-- [ ] update the version in `pydicom/_version.py` in master to next development version (major.minor.0.dev0)
+- [ ] update the version in `pydicom/_version.py` in master to next development version (major.minor.0.dev0),
+      and update the DOI in the README.md
 - [ ] merge auto-generated PR in conda-forge pydicom-feedstock
-- [ ] update DOI (check for the number at https://zenodo.org/account/settings/github/repository/pydicom/pydicom)
 - [ ] announce on pydicom google group
 ```
 
