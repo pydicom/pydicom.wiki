@@ -8,7 +8,7 @@
 - [update documentation version on GitHub Pages](#update-documentation-version)
 - merge auto-generated [PR in conda-forge pydicom-feedstock](https://github.com/conda-forge/pydicom-feedstock/pulls)
 - update the version in `pydicom/_version.py` in master to next development version 'major.minor.0.dev0'
-- update DOI (check for newer version at https://zenodo.org/record/3333768)
+- update DOI (check for the number at https://zenodo.org/account/settings/github/repository/pydicom/pydicom)
 - announce on pydicom google group
 
 
@@ -25,7 +25,7 @@ Copy the following block into your release issue to get a clickable check list:
 - [ ] update documentation version on GitHub Pages
 - [ ] update the version in `pydicom/_version.py` in master to next development version (major.minor.0.dev0)
 - [ ] merge auto-generated PR in conda-forge pydicom-feedstock
-- [ ] update DOI (check for newer version at https://zenodo.org/record/3333768)
+- [ ] update DOI (check for the number at https://zenodo.org/account/settings/github/repository/pydicom/pydicom)
 - [ ] announce on pydicom google group
 ```
 
