@@ -24,7 +24,7 @@ For Python 3, and Ubuntu 19.04+ or Debian Buster+.
   $ find /usr -name libgdcmCommon.so.*
   [path/to/.so/files]/libgdcmCommon.so.2.8.8
   ```
-5. Using the file paths found from the previous step, copy them to the virtualenv
+5. Using the file paths found from the previous step, copy these files to the virtualenv
   ```shell
   $ cp [path/to/package]/gdcm.py [path/to/env]/lib/python3.7/site-packages/
   $ cp [path/to/package]/gdcmswig.py [path/to/env]/lib/python3.7/site-packages/
