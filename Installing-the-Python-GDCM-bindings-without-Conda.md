@@ -5,13 +5,15 @@ For Python 3, and Ubuntu 19.04+ or Debian Buster+.
 1. Install [virtualenv](https://pypi.org/project/virtualenv/) and [virtualenvwrapper](https://pypi.org/project/virtualenvwrapper/) 
   ```
   $ pip install virtualenv virtualenvwrapper
-  ...
-  New python executable in [path/to/env]/bin/python3.7
-  ...
   ```
 2. Create a new virtualenv
   ```
   $ mkvirtualenv -p /usr/bin/python3.7 py37-gdcm
+  ...
+  New python executable in [path/to/env]/bin/python3.7
+  ...
+  (py37-gdcm) $ deactivate
+  $
   ```
 3. Install `python3-gdcm`
   ```
@@ -33,6 +35,7 @@ For Python 3, and Ubuntu 19.04+ or Debian Buster+.
   ```
 6. Test that everything works OK
   ```
+  $ workon py37-gdcm
   (py37-gdcm) $ python
   Python 3.7.5 (default, Nov  7 2019, 10:50:52) 
   [GCC 8.3.0] on linux
