@@ -1,5 +1,6 @@
 # Release Checklist
 - review issues and PRs for what should be included
+- update to newest DICOM standard
 - create an issue for the release and [copy the check list]() there
 - update Release Notes by going through revision history
 - update the version in `pydicom/_version.py` to release
@@ -18,6 +19,7 @@ Copy the following block into your release issue to get a clickable check list:
 ```
 ### Release check list ([more information](https://github.com/pydicom/pydicom/wiki/Pydicom-Release-Checklist))
 - [ ] go through issues and close, assign to this version, or assign to future versions
+- [ ] update to newest DICOM standard
 - [ ] go through PRs to see which can be pulled in before release
 - [ ] update Release Notes by going through revision history
 - [ ] update the version in `pydicom/_version.py` to release
