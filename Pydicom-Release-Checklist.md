@@ -23,7 +23,7 @@ Copy the following block into your release issue to get a clickable check list:
 - [ ] ensure deprecated classes, functions, etc. scheduled for removal have been removed
 - [ ] update to newest DICOM standard
 - [ ] go through PRs to see which can be pulled in before release
-- [ ] update Release Notes by going through revision history
+- [ ] update Release Notes by going through revision history, and add release notes file to index.rst
 - [ ] update the version in `pydicom/_version.py` to release
 - [ ] check in the changes and create a branch and a GitHub release
 - [ ] get the new DOI at https://zenodo.org/account/settings/github/repository/pydicom/pydicom),
@@ -100,8 +100,8 @@ The documentation version is updated by updating the link to the documentation:
 ```
 git checkout gh-pages
 cp -r dev major.minor  # major.minor represent a version of the release (1.0)
-unlink stable
-ln -s major.minor stable
+unlink stable          (Note: haven't got this to work on Windows, instead delete 'stable' folder and copy major.minor to 'stable' ...)
+ln -s major.minor stable   (...including patch versions, to force rebuild with new index and to update online)
 git add major.minor
 git commit -am 'DOC new release major.minor [skip-ci]'
 git push origin gh-pages  (commits directly, no PR needed)
