@@ -23,7 +23,7 @@ For Python 3, and Ubuntu 19.04+ or Debian Buster+ (requires ``sudo``).
   ```
   $ find /usr -name gdcm.py
   [path/to/package]/gdcm.py
-  $ find /usr -name libgdcmCommon.so.*
+  $ find /usr -name "libgdcmCommon.so.*"
   [path/to/.so/files]/libgdcmCommon.so.2.8.8
   ```
 5. Using the file paths found from the previous step, copy these files to the virtualenv
