@@ -6,7 +6,7 @@ For Python 3, and Ubuntu 19.04+ or Debian Buster+ (requires ``sudo``). Note: Ubu
   ```
   $ pip install virtualenv virtualenvwrapper
   ```
-2. Create a new virtualenv (other current versions of Python should also work)
+2. Create a new virtualenv
   ```
   $ mkvirtualenv -p /usr/bin/python3.8 py38-gdcm
   ...
