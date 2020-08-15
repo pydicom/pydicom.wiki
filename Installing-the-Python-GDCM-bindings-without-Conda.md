@@ -1,6 +1,6 @@
 ## Installing the Python GDCM bindings without Conda (Ubuntu/Debian)
 
-For Python 3.8 only, and Ubuntu 19.04+ or Debian Buster+ (requires ``sudo``).
+For Python 3, and Ubuntu 19.04+ or Debian Buster+ (requires ``sudo``). Note: Ubuntu 20.04 only works with Python 3.8.
 
 1. Install [virtualenv](https://pypi.org/project/virtualenv/) and [virtualenvwrapper](https://pypi.org/project/virtualenvwrapper/) 
   ```
