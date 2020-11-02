@@ -101,10 +101,10 @@ The documentation version is updated by updating the link to the documentation:
 ```
 git checkout gh-pages
 cp -r dev major.minor  # major.minor represent a version of the release (1.0)
-unlink stable          (Note: haven't got this to work on Windows, instead delete 'stable' folder and copy major.minor to 'stable' ...)
+unlink stable          (Note: haven't got this to work on Windows, instead delete 'stable' folder and copy _previous_ major.minor to 'stable' ...)
 ln -s major.minor stable   (...including patch versions, to force rebuild with new index and to update online)
 git add major.minor
-git commit -am 'DOC new release major.minor [skip-ci]'
+git commit -am 'DOC new release major.minor [skip ci]'
 git push origin gh-pages  (commits directly, no PR needed)
 ```
 
