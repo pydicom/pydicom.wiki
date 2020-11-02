@@ -5,9 +5,10 @@
 - create an issue for the release and [copy the check list]() there
 - update the version in `pydicom/_version.py` to release
 - check in the changes and [create a branch and a GitHub release](#create-a-branch-and-a-github-release)
+- Check in [Github Actions](https://github.com/pydicom/pydicom/actions) that the release workflow has completed
+- if release workflow did not work, relaunch if possible, or see [publish on PyPi](#publish-on-pypi) to do it 'manually'
 - check for the new DOI at https://zenodo.org/account/settings/github/repository/pydicom/pydicom),
   and update the  README.md in the release branch
-- [publish on PyPi](#publish-on-pypi)
 - [update documentation version on GitHub Pages](#update-documentation-version)
 - merge auto-generated [PR in conda-forge pydicom-feedstock](https://github.com/conda-forge/pydicom-feedstock/pulls)
 - update the version in `pydicom/_version.py` in master to next development version 'major.minor.0.dev0',
@@ -20,14 +21,13 @@ Copy the following block into your release issue to get a clickable check list:
 ### Release check list ([more information](https://github.com/pydicom/pydicom/wiki/Pydicom-Release-Checklist))
 - [ ] go through issues and close, assign to this version, or assign to future versions
 - [ ] ensure deprecated classes, functions, etc. scheduled for removal have been removed
-- [ ] update to newest DICOM standard
+- [ ] update to newest DICOM standard, and update `__dicom_version__` in `pydicom/_version.py`
 - [ ] go through PRs to see which can be pulled in before release
-- [ ] update Release Notes by going through revision history, and add release notes file to index.rst
 - [ ] update the version in `pydicom/_version.py` to release
 - [ ] check in the changes and create a branch and a GitHub release
+- [ ] Check in [Github Actions](https://github.com/pydicom/pydicom/actions) that the release workflow has completed
 - [ ] get the new DOI at https://zenodo.org/account/settings/github/repository/pydicom/pydicom),
       and update the README.md in the release branch
-- [ ] publish on PyPi
 - [ ] update documentation version on GitHub Pages
 - [ ] update the version in `pydicom/_version.py` in master to next development version (major.minor.0.dev0),
       and update the DOI in the README.md
@@ -35,8 +35,10 @@ Copy the following block into your release issue to get a clickable check list:
 - [ ] announce on pydicom google group
 ```
 
-## Publish on Pypi
+## Publish on Pypi (only use this if github actions workflow did not complete)
 ### Preconditions
+
+
 Make sure your ~/.pypirc file looks like this:
 ```
 [distutils]
@@ -89,7 +91,7 @@ Check again [on PyPi](https://pypi.org/project/pydicom).
 * on the [GitHub project page](https://github.com/pydicom/pydicom), create a release branch by clicking on the `branch` dropdown and typing the release version number (in the format #.#.#) into the text field
 * go to [Draft a New Release](https://github.com/pydicom/pydicom/releases/new)
 * enter the tag version in the format `v#.#.#`, e.g. the version number with a prepended "v"
-* enter the "pydicom vX.X.X" as the release title
+* enter "pydicom vX.X.X" as the release title
 * add a short description for the release (you may edit this later!)
 * click "Publish release"
 
