@@ -1,9 +1,8 @@
 # Release Checklist
 - review issues and PRs for what should be included
 - ensure deprecated classes, functions, etc. scheduled for removal have been removed
-- update to newest DICOM standard
+- update to newest DICOM standard, and the `__dicom_version__` in `pydicom/_version.py`
 - create an issue for the release and [copy the check list]() there
-- update Release Notes by going through revision history
 - update the version in `pydicom/_version.py` to release
 - check in the changes and [create a branch and a GitHub release](#create-a-branch-and-a-github-release)
 - check for the new DOI at https://zenodo.org/account/settings/github/repository/pydicom/pydicom),
@@ -88,9 +87,9 @@ Check again [on PyPi](https://pypi.org/project/pydicom).
 ## Create a branch and a GitHub release
 
 * on the [GitHub project page](https://github.com/pydicom/pydicom), create a release branch by clicking on the `branch` dropdown and typing the release version number (in the format #.#.#) into the text field
-* go to [Releases](https://github.com/pydicom/pydicom/releases) and click on "Draft a new release"
+* go to [Draft a New Release](https://github.com/pydicom/pydicom/releases/new)
 * enter the tag version in the format `v#.#.#`, e.g. the version number with a prepended "v"
-* enter the version number as the release title
+* enter the "pydicom vX.X.X" as the release title
 * add a short description for the release (you may edit this later!)
 * click "Publish release"
 
