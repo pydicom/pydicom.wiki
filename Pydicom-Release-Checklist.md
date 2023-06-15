@@ -10,7 +10,7 @@
 - check for the new DOI at https://zenodo.org/account/settings/github/repository/pydicom/pydicom),
   and update the  README.md in the release branch
 - [update documentation version on GitHub Pages](#update-documentation-version)
-- merge auto-generated [PR in conda-forge pydicom-feedstock](https://github.com/conda-forge/pydicom-feedstock/pulls)
+- merge auto-generated [PR in conda-forge pydicom-feedstock](https://github.com/conda-forge/pydicom-feedstock/pulls). You may have to clone the autotick-bot fork and update recipes/meta.yml, as per the message in the PR.
 - update the version in `pydicom/_version.py` in master to next development version 'major.minor.0.dev0',
   and update the DOI in the README.md
 - announce on pydicom google group
