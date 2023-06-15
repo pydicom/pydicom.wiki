@@ -31,7 +31,7 @@ Copy the following block into your release issue to get a clickable check list:
 - [ ] update documentation version on GitHub Pages
 - [ ] update the version in `pydicom/_version.py` in master to next development version (major.minor.0.dev0),
       and update the DOI in the README.md
-- [ ] merge auto-generated PR in conda-forge pydicom-feedstock
+- [ ] merge auto-generated PR in conda-forge pydicom-feedstock.  You may have to clone the autotick-bot fork and update recipes/meta.yml, as per the message in the PR.
 - [ ] announce on pydicom google group
 ```
 
